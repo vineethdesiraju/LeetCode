@@ -20,6 +20,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/vineethdesiraju/LeetCode/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0074-search-a-2d-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0136-single-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
@@ -52,6 +53,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
@@ -77,4 +79,8 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0136-single-number) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
