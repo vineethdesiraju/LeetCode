@@ -8,6 +8,7 @@
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/vineethdesiraju/LeetCode/tree/master/0125-valid-palindrome) |
+| [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/vineethdesiraju/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Stack
 |  |
@@ -59,6 +60,7 @@
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vineethdesiraju/LeetCode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 | [1768-merge-strings-alternately](https://github.com/vineethdesiraju/LeetCode/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
@@ -101,4 +103,8 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
