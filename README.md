@@ -120,4 +120,5 @@
 |  |
 | ------- |
 | [1148-article-views-i](https://github.com/vineethdesiraju/LeetCode/tree/master/1148-article-views-i) |
+| [1683-invalid-tweets](https://github.com/vineethdesiraju/LeetCode/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->
