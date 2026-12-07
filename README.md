@@ -116,4 +116,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/vineethdesiraju/LeetCode/tree/master/0014-longest-common-prefix) |
+## Database
+|  |
+| ------- |
+| [1148-article-views-i](https://github.com/vineethdesiraju/LeetCode/tree/master/1148-article-views-i) |
 <!---LeetCode Topics End-->
