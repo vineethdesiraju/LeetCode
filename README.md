@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -41,6 +42,7 @@
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/vineethdesiraju/LeetCode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vineethdesiraju/LeetCode/tree/master/0724-find-pivot-index) |
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
@@ -149,4 +151,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vineethdesiraju/LeetCode/tree/master/0005-longest-palindromic-substring) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
