@@ -1,37 +1,35 @@
 class Solution:
     def search(self, nums: list[int], target: int) -> int:
-        #find min index similar to leetcode 153
-        n=len(nums)
-        l=0
-        r=n-1
-        while l<r:
-            m=(l+r)//2
-            if nums[m]>nums[r]:
-                l=m+1
-            else:
-                r=m
-        min_index=l
+        #when we find mid, either left of it will be sorted or right of it will be sorted
+        #find mid, and check if target is in sorted part, if yes then apply binary search there
+        #else do left=mid+1 as the target exists there
+        #now again in the unsorted part find mid, there must be a sorted part there as well, either on left of mid or right
+        #if the target is in sorted part do bs, else do left=mid+1, and finally get the target
 
-        #new binary search, from 0 to pivot, and pivot to n-1
-        if min_index==0:
-            l=0
-            r=n-1
-        elif target>=nums[0] and target<=nums[min_index-1]:  #if its in the left partition
-            l=0
-            r=min_index-1
-        else:
-            l=min_index
-            r=n-1
-        while l<=r:
-            m=(l+r)//2
-            if nums[m]==target:
-                return m
-            elif nums[m]<target:
-                l=m+1
+        low=0
+        high=len(nums)-1
+        while low<=high:
+            mid=(low+high)//2
+            if nums[mid]==target:
+                return mid
+            #if left half is sorted
+            if nums[mid]>=nums[low]:
+            #if target is in left half
+                if nums[low]<=target<nums[mid]:
+                    high=mid-1
+            #if target is in right half 
+                else:
+                    low=mid+1
+            #if right half is sorted
             else:
-                r=m-1
+            #if target is in right half
+                if nums[mid]<target<=nums[high]:
+                    low=mid+1
+            #if target is in left half
+                else:
+                    high=mid-1
         return -1
 
 
-
         
+            
