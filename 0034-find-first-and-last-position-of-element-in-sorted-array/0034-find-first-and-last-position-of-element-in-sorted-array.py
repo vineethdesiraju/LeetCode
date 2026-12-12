@@ -5,6 +5,8 @@ class Solution:
         high=n-1
         ans1=-1
         ans2=-1
+
+        #for first occurence, do binary search, once we get mid==target, we dont want any mid=target thats greater than curent mid coz we need first occcurence, so do high=mid-1 to search for mids=target that are less than current mid
         while low<=high:
             mid=(low+high)//2
             if nums[mid]==target:
@@ -19,6 +21,7 @@ class Solution:
 
         low=0
         high=n-1
+        #for last occurence, do binary search, once we get mid==target, we dont want any mid=target thats less than curent mid coz we need last occcurence, so do low=mid+1 to search for mids=target that are greater than current mid
         while low<=high:
             mid=(low+high)//2
             if nums[mid]==target:
