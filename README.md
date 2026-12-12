@@ -51,6 +51,7 @@
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/vineethdesiraju/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2239-find-closest-number-to-zero](https://github.com/vineethdesiraju/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vineethdesiraju/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -100,6 +101,7 @@
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vineethdesiraju/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Greedy
 |  |
 | ------- |
@@ -132,12 +134,14 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Sorting
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/vineethdesiraju/LeetCode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -172,4 +176,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
