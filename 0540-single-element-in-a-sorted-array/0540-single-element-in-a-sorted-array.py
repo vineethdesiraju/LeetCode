@@ -23,4 +23,23 @@ class Solution:
                 return nums[mid] #if both left anf right of mid are not equal to mid, then thats the ans
         return nums[low] #do this coz if there is only 1 element, low and high are 0, then low<high fails and ans is null, but ans is actually the only element which is either in nums[low] or nums[high]
 
+'''
+1 1 2 3 3 4 4 8 8 
+pair in 2, 11, 23,34,48,8
+33 44 88 are failing because of 2
+so only 11 is true pair, so we need to find first false pair, because after that pair all pairs are false, and return the first element of the first false pair
+
+low=0
+high=n-1
+while low<=high:
+    mid=low+high //2
+    if mid%2==0:
+        mid=mid-1 (to compar indices we need mid to be even, so that we can compare mid and mid+1) (01 23 45 67 etc)
+        if nums[mid]==nums[mid+1]:
+            low=mid+2
+        else:
+            ans=nums[mid]
+            right=mid-1
+reutrn ans
+'''
         
