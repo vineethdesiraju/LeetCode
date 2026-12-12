@@ -88,6 +88,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/vineethdesiraju/LeetCode/tree/master/0162-find-peak-element) |
@@ -114,6 +115,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
@@ -164,4 +166,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/vineethdesiraju/LeetCode/tree/master/0278-first-bad-version) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
