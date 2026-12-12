@@ -20,7 +20,7 @@ class Solution:
                 else:
                     low=mid+1
             else:
-                return nums[mid]
-        return nums[low]
+                return nums[mid] #if both left anf right of mid are not equal to mid, then thats the ans
+        return nums[low] #do this coz if there is only 1 element, low and high are 0, then low<high fails and ans is null, but ans is actually the only element which is either in nums[low] or nums[high]
 
         
