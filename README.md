@@ -61,6 +61,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vineethdesiraju/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
+| [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
@@ -83,6 +84,7 @@
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/vineethdesiraju/LeetCode/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
@@ -126,6 +128,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
+| [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
@@ -188,4 +191,8 @@
 | ------- |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
