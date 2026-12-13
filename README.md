@@ -42,6 +42,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0228-summary-ranges](https://github.com/vineethdesiraju/LeetCode/tree/master/0228-summary-ranges) |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -87,6 +88,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
@@ -105,6 +107,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/vineethdesiraju/LeetCode/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
@@ -136,11 +139,13 @@
 ## Pigeonhole Principle
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0136-single-number) |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Matrix
 |  |
 | ------- |
@@ -198,6 +203,7 @@
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 ## Linked List
 |  |
 | ------- |
