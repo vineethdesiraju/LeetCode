@@ -7,13 +7,13 @@ class Solution:
         right=len(nums)-1
         result=[]
         while left<=right:
-            l=nums[left]*nums[left]
-            r=nums[right]*nums[right]
-            if l>r:
-                result.append(l)
+            x=nums[left]*nums[left]
+            y=nums[right]*nums[right]
+            if x>y:
+                result.append(x)
                 left+=1
             else:
-                result.append(r)
+                result.append(y)
                 right-=1
         return result[::-1]
 
