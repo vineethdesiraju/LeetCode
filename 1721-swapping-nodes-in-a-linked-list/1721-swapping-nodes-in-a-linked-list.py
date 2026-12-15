@@ -17,7 +17,7 @@ class Solution:
         curr1=head
         for _ in range(k-1):
             curr1=curr1.next
-
+        #move curr2 to n-kth value
         curr2=head
         for _ in range(count-k):
             curr2=curr2.next
