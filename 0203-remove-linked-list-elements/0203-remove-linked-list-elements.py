@@ -11,10 +11,10 @@ class Solution:
         prev=dummy
         curr=head
         while curr:
-            if curr.val==val:
+            if curr.val==val: #if we got the value then make prev.next point to curr.next and then make curr go to next position
                 prev.next=curr.next
                 curr=curr.next
-            else:
+            else:#else just keeping moving curr and prev until we get the value
                 prev=curr
                 curr=curr.next
         return dummy.next
