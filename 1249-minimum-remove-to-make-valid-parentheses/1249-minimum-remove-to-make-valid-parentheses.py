@@ -1,6 +1,7 @@
 class Solution:
     def minRemoveToMakeValid(self, s: str) -> str:
         #this is LC 20 again, but instead of returning False on a bad bracket, you delete it. To delete it, you need to know where it is, so the stack stores indices instead of characters.
+        #we dont really care about the letters in between, just check if the pairs of brackets exist
         chars=list(s) #in order to edit the string we convert to list
         stack=[]
         for i in range(len(chars)):
@@ -11,7 +12,7 @@ class Solution:
                     stack.pop()
                 else:
                     chars[i]=''  #it has no pair, so delete it from chars, so when we join it later as string we dont see it in the output
-        for i in stack: #if after all this, a few opening brckets are left, make those indices also '' so delete from char
+        for i in stack: #if after all this, a few opening brckets are left, make those indices also '' to delete from char
             chars[i]=''
 
         return "".join(chars)
