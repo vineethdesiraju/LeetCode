@@ -1,18 +1,19 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         d={')':'(','}':'{', ']':'[' }
+    #in the stack, we only append opening brackets, and whenevr we come acrooss closing, we check if stack[-1] has the exact matching pair or not
         stack=[]
-        for c in s:
-            if c not in d:  #basically if c is an opening bracekt,,,because d has keys of only closing brackets
-                stack.append(c)
-            else:
-                if len(stack)==0: #if stack is empty and we came across a closing bracket
-                    return  False
+        for char in s:
+            if char in d: #if the character is a closing bracket
+                if len(stack)>0 and stack[-1]==d[char]: 
+#say we encounter ), we have to check if ( is the latest element in stack, for this to happen, len(stack) should be>0
+#and also d[char], ie d[)] should be (, meaning if we come across ) in the string, stack[-1] should be (, if it is, then we can safely remove it
+                    stack.pop()
                 else:
-                    popp=stack.pop()
-                    if popp!=d[c]:
-                        return False
-        if len(stack)==0:
+                    return False
+            else:
+                stack.append(char) #if its opening bracket then append it to stack
+        if len(stack)==0: #after the whole process if all elements are removed from stack then we got all pairs so return true
             return True
         else:
             return False
