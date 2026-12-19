@@ -54,6 +54,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0228-summary-ranges](https://github.com/vineethdesiraju/LeetCode/tree/master/0228-summary-ranges) |
 | [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
@@ -105,6 +106,7 @@
 | [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -134,6 +136,7 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/vineethdesiraju/LeetCode/tree/master/0011-container-with-most-water) |
+| [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 ## Sliding Window
 |  |
 | ------- |
@@ -172,6 +175,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/vineethdesiraju/LeetCode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -254,4 +258,8 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/vineethdesiraju/LeetCode/tree/master/0739-daily-temperatures) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
