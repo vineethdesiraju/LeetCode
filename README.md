@@ -17,6 +17,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/vineethdesiraju/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vineethdesiraju/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/vineethdesiraju/LeetCode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Stack
 |  |
@@ -69,6 +70,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/vineethdesiraju/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vineethdesiraju/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2239-find-closest-number-to-zero](https://github.com/vineethdesiraju/LeetCode/tree/master/2239-find-closest-number-to-zero) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vineethdesiraju/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
@@ -113,6 +115,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/vineethdesiraju/LeetCode/tree/master/1768-merge-strings-alternately) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/vineethdesiraju/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Binary Search
 |  |
