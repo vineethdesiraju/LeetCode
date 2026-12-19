@@ -65,6 +65,7 @@
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vineethdesiraju/LeetCode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/vineethdesiraju/LeetCode/tree/master/0739-daily-temperatures) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/vineethdesiraju/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/vineethdesiraju/LeetCode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -133,6 +134,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/vineethdesiraju/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/vineethdesiraju/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
