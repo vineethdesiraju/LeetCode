@@ -64,6 +64,7 @@
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/vineethdesiraju/LeetCode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/vineethdesiraju/LeetCode/tree/master/0739-daily-temperatures) |
+| [0860-lemonade-change](https://github.com/vineethdesiraju/LeetCode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/vineethdesiraju/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/vineethdesiraju/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -137,6 +138,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/vineethdesiraju/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/vineethdesiraju/LeetCode/tree/master/0860-lemonade-change) |
 ## Sliding Window
 |  |
 | ------- |
