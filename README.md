@@ -77,6 +77,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vineethdesiraju/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/vineethdesiraju/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
 | [2239-find-closest-number-to-zero](https://github.com/vineethdesiraju/LeetCode/tree/master/2239-find-closest-number-to-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/vineethdesiraju/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vineethdesiraju/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
@@ -88,6 +89,7 @@
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
+| [2295-replace-elements-in-an-array](https://github.com/vineethdesiraju/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/vineethdesiraju/LeetCode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Prefix Sum
 |  |
@@ -219,6 +221,7 @@
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
+| [2295-replace-elements-in-an-array](https://github.com/vineethdesiraju/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/vineethdesiraju/LeetCode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Interactive
 |  |
