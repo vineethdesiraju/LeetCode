@@ -61,6 +61,7 @@
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/vineethdesiraju/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0611-valid-triangle-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/vineethdesiraju/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
@@ -118,6 +119,7 @@
 | [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
 | [0567-permutation-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0567-permutation-in-string) |
+| [0611-valid-triangle-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -139,6 +141,7 @@
 | [0278-first-bad-version](https://github.com/vineethdesiraju/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0611-valid-triangle-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/vineethdesiraju/LeetCode/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/vineethdesiraju/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -150,6 +153,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/vineethdesiraju/LeetCode/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
+| [0611-valid-triangle-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0860-lemonade-change](https://github.com/vineethdesiraju/LeetCode/tree/master/0860-lemonade-change) |
 ## Sliding Window
 |  |
@@ -190,6 +194,7 @@
 | [0016-3sum-closest](https://github.com/vineethdesiraju/LeetCode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
+| [0611-valid-triangle-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0611-valid-triangle-number) |
 | [0658-find-k-closest-elements](https://github.com/vineethdesiraju/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/vineethdesiraju/LeetCode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
