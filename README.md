@@ -173,6 +173,7 @@
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 ## Pigeonhole Principle
@@ -287,4 +288,24 @@
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/vineethdesiraju/LeetCode/tree/master/0455-assign-cookies) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
