@@ -9,6 +9,7 @@
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/vineethdesiraju/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/vineethdesiraju/LeetCode/tree/master/0071-simplify-path) |
 | [0125-valid-palindrome](https://github.com/vineethdesiraju/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/vineethdesiraju/LeetCode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/vineethdesiraju/LeetCode/tree/master/0392-is-subsequence) |
@@ -25,6 +26,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
+| [0071-simplify-path](https://github.com/vineethdesiraju/LeetCode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0143-reorder-list) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
