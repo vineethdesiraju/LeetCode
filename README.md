@@ -139,6 +139,7 @@
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/vineethdesiraju/LeetCode/tree/master/1768-merge-strings-alternately) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vineethdesiraju/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vineethdesiraju/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -280,6 +281,7 @@
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0328-odd-even-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
