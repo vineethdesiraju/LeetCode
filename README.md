@@ -29,6 +29,7 @@
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/vineethdesiraju/LeetCode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vineethdesiraju/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vineethdesiraju/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -58,6 +59,7 @@
 | [0088-merge-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vineethdesiraju/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vineethdesiraju/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/vineethdesiraju/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/vineethdesiraju/LeetCode/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vineethdesiraju/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -183,6 +185,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/vineethdesiraju/LeetCode/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/vineethdesiraju/LeetCode/tree/master/0069-sqrtx) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/vineethdesiraju/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
