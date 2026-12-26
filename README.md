@@ -29,6 +29,7 @@
 | [0020-valid-parentheses](https://github.com/vineethdesiraju/LeetCode/tree/master/0020-valid-parentheses) |
 | [0071-simplify-path](https://github.com/vineethdesiraju/LeetCode/tree/master/0071-simplify-path) |
 | [0143-reorder-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/vineethdesiraju/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
@@ -288,6 +289,7 @@
 ## Design
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/vineethdesiraju/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
 |  |
