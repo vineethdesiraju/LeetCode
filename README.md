@@ -35,6 +35,7 @@
 | [0155-min-stack](https://github.com/vineethdesiraju/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0682-baseball-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/vineethdesiraju/LeetCode/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vineethdesiraju/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -195,6 +196,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/vineethdesiraju/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/vineethdesiraju/LeetCode/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
+| [0445-add-two-numbers-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [3894-traffic-signal-color](https://github.com/vineethdesiraju/LeetCode/tree/master/3894-traffic-signal-color) |
@@ -288,6 +290,7 @@
 | [0206-reverse-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0328-odd-even-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0707-design-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0707-design-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/vineethdesiraju/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
