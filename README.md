@@ -23,6 +23,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/vineethdesiraju/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/vineethdesiraju/LeetCode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vineethdesiraju/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/vineethdesiraju/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -195,6 +196,7 @@
 | [0292-nim-game](https://github.com/vineethdesiraju/LeetCode/tree/master/0292-nim-game) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
+| [3894-traffic-signal-color](https://github.com/vineethdesiraju/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Pigeonhole Principle
 |  |
 | ------- |
@@ -253,6 +255,7 @@
 | [2390-removing-stars-from-a-string](https://github.com/vineethdesiraju/LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/vineethdesiraju/LeetCode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3842-toggle-light-bulbs](https://github.com/vineethdesiraju/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/vineethdesiraju/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Interactive
 |  |
 | ------- |
