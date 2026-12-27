@@ -6,6 +6,7 @@ class ListNode:
 class MyLinkedList:
 
     def __init__(self):
+        #acts as dummy variable , initializing a ll is making an empty list, or just making a dummy node to use it later
         self.head=ListNode(0)
         self.size=0
         
