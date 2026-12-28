@@ -32,6 +32,7 @@
 | [0071-simplify-path](https://github.com/vineethdesiraju/LeetCode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/vineethdesiraju/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/vineethdesiraju/LeetCode/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/vineethdesiraju/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/vineethdesiraju/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/vineethdesiraju/LeetCode/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/vineethdesiraju/LeetCode/tree/master/0232-implement-queue-using-stacks) |
@@ -353,6 +354,7 @@
 | [0110-balanced-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/vineethdesiraju/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -365,6 +367,7 @@
 | [0110-balanced-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/vineethdesiraju/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -377,6 +380,7 @@
 | [0110-balanced-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0110-balanced-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0112-path-sum) |
+| [0144-binary-tree-preorder-traversal](https://github.com/vineethdesiraju/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/vineethdesiraju/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Breadth-First Search
