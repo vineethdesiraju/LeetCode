@@ -202,6 +202,7 @@
 | [0445-add-two-numbers-ii](https://github.com/vineethdesiraju/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0504-base-7](https://github.com/vineethdesiraju/LeetCode/tree/master/0504-base-7) |
 | [0523-continuous-subarray-sum](https://github.com/vineethdesiraju/LeetCode/tree/master/0523-continuous-subarray-sum) |
+| [2235-add-two-integers](https://github.com/vineethdesiraju/LeetCode/tree/master/2235-add-two-integers) |
 | [3894-traffic-signal-color](https://github.com/vineethdesiraju/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Pigeonhole Principle
 |  |
